@@ -4,17 +4,6 @@
   <strong>TI, desenvolvimento, infraestrutura e automações na prática.</strong>
 </p>
 
-<p align="center">
-  <a href="https://github.com/ItsMuriloa">
-    <img src="https://komarev.com/ghpvc/?username=ItsMuriloa&style=flat-square&color=0E75B6" alt="Profile views" />
-  </a>
-  <a href="https://www.linkedin.com/in/itsmuriloa/">
-    <img src="https://img.shields.io/badge/LinkedIn-itsmuriloa-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-</p>
-
----
-
 ## Sobre mim
 
 Sou o **Murilo Alves**, graduando em Engenharia de Software e profissional de TI em desenvolvimento, com perfil prático, curioso e focado em resolver problemas reais.
@@ -76,7 +65,10 @@ Problema real -> análise -> código -> banco de dados -> deploy -> automação 
 <p align="left">
   <img src="https://img.shields.io/badge/Windows%2011-Ambiente-0078D4?style=flat-square&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/WSL2-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
+  <img src="https://img.shields.io/badge/Oracle%20VPS-Servidor-F80000?style=flat-square&logo=oracle&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/n8n-Automações-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Baserow-Banco%20visual-1F6FEB?style=flat-square" />
   <img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
 </p>
@@ -92,33 +84,7 @@ Problema real -> análise -> código -> banco de dados -> deploy -> automação 
 | **Cadastro de Atletas** | Exercício de fixação para praticar estrutura de código, entrada de dados e organização da lógica | JavaScript |
 | **Notas de Atletas** | Projeto de estudo para praticar cálculos, arrays, regras de negócio simples e validação de lógica | JavaScript |
 | **Projeto privado em equipe** | Experiência com desenvolvimento de interface e projeto real em repositório privado | React, Vite, JavaScript, Git |
-| **Rotina de TI e infraestrutura** | Experiência prática com suporte técnico, servidores, DNS, e-mail corporativo, VPS e investigações de falhas | Linux, VPS, Nginx, Docker, Google Workspace |
-
----
-
-## Como eu gosto de aprender
-
-- Primeiro eu tento entender o problema
-- Depois quebro em partes menores
-- Testo em ambiente seguro quando possível
-- Analiso erros e saídas do terminal
-- Documento o que funcionou e o que deu errado
-- Transformo o aprendizado em checklist, guia ou projeto
-
-Gosto de explicações em camadas: visão simples, conceitos importantes, exemplos práticos, comandos, validação e resumo final.
-
----
-
-## GitHub Stats
-
-<p align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=ItsMuriloa&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ItsMuriloa&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ItsMuriloa&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
-</p>
+| **Rotina de TI e infraestrutura** | Experiência prática com suporte técnico, servidores, DNS, e-mail corporativo, VPS e investigações de falhas | Linux, VPS, Docker, Google Workspace |
 
 ---
 
