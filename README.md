@@ -54,19 +54,19 @@ Problema real -> análise -> código -> banco de dados -> deploy -> automação 
 
 ## Estudando e praticando
 
-- **Backend:** PHP, Laravel, Node.js, Flask e APIs
+- **Backend:** PHP, MySQL e fundamentos de APIs
 - **Frontend:** HTML, CSS, JavaScript, React, Vite e interfaces web
-- **Infraestrutura:** Linux, SSH, VPS, Nginx, Docker, CloudPanel e DNS
-- **Banco de dados:** PostgreSQL, MySQL, modelagem e padronização de tabelas
-- **DevOps:** Git, GitHub Actions, runners e noções de deploy automatizado
-- **Automações:** n8n, scripts, integrações com APIs e uso de IA como copiloto técnico
+- **Infraestrutura:** Linux, SSH, VPS, Docker, DNS e noções de deploy
+- **Banco de dados:** MySQL, modelagem e padronização de tabelas
+- **DevOps:** Git, GitHub e organização de fluxo de trabalho
+- **Automações:** scripts, integrações com APIs e uso de IA como copiloto técnico
 
 ---
 
 ## Tecnologias
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,nodejs,php,laravel,python,flask,mysql,postgres,linux,docker,nginx,git,github,vscode" alt="Tecnologias" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,php,mysql,linux,docker,git,github,vscode" alt="Tecnologias" />
 </p>
 
 ---
@@ -77,10 +77,8 @@ Problema real -> análise -> código -> banco de dados -> deploy -> automação 
   <img src="https://img.shields.io/badge/Windows%2011-Ambiente-0078D4?style=flat-square&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/WSL2-Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-Containers-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-Web%20Server-009639?style=flat-square&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-Repositórios-181717?style=flat-square&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS%20Code-Editor-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-Automações-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
 </p>
 
 ---
